@@ -1,0 +1,484 @@
+canonical_identifier: bkk:krp/KR6c0015/v1
+canonical_location: https://kanripo.org/bkk/KR6c0015/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說佛母寶德藏般若波羅蜜經
+  identifiers:
+    alt_id:
+    - T08n0229
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T08/T08n0229.xml
+    old_id: T08n0229
+  edition:
+    short: bkk
+editions:
+- short: 明
+  label: 明
+  source_xml_id: wit2
+- short: 宋
+  label: 宋
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 元
+  label: 元
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0015_000.yaml, hash: 'sha256:d2541e44916eca2b4966c4e2dae0a2edcec9f5f2615e19ea536d2fc971b32b64'}
+  - {seq: 1, filename: KR6c0015_001.yaml, hash: 'sha256:70f348ca04d95aaee2e7f024e19cb59d87bb80ec8811fd0dd03f7e2a2a7ff5a7'}
+  - {seq: 2, filename: KR6c0015_002.yaml, hash: 'sha256:3f947deda6d4c0e2756d00c8c2accdbfb7afc551fbe55f6a91759c08bca1e770'}
+  - {seq: 3, filename: KR6c0015_003.yaml, hash: 'sha256:d396c9bf1d89a33eb94b33646bd1d70a92c564221182efa9525b056899a454a3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6c0015_001.markers.yaml, hash: 'sha256:442a61c40bd37c79d6d91321dd9abd03672eb6f598a6254db7e168ed5709b041'}
+  - {seq: 2, role: markers, filename: assets/KR6c0015_002.markers.yaml, hash: 'sha256:28428fe7e5625a7b1466d6cb7271ae697a791e3c5a6062fa73d5055a75474a42'}
+  - {seq: 3, role: markers, filename: assets/KR6c0015_003.markers.yaml, hash: 'sha256:02356c9bfcff7a141a46129ff931a09c9fb3ce3ec832b78706b063810ecec5f4'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3323
+  label: '佛說佛母寶德藏般若波羅蜜經
+
+    卷上'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-1
+    span:
+    - body
+    - 24
+    - 24
+  label: 1 行品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-2
+    span:
+    - body
+    - 869
+    - 869
+  label: 2 帝釋品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-3
+    span:
+    - body
+    - 883
+    - 883
+  label: 歡喜地攝布施波羅蜜伽陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-4
+    span:
+    - body
+    - 1212
+    - 1212
+  label: 3 持無量功德建塔品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-5
+    span:
+    - body
+    - 1231
+    - 1231
+  label: 無垢地攝持戒波羅蜜伽陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-6
+    span:
+    - body
+    - 1466
+    - 1466
+  label: 4 功德品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-7
+    span:
+    - body
+    - 1480
+    - 1480
+  label: 發光地攝忍辱波羅蜜伽陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-8
+    span:
+    - body
+    - 1687
+    - 1687
+  label: 5 福量品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-9
+    span:
+    - body
+    - 1701
+    - 1701
+  label: 焰慧地攝精進波羅蜜伽陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-10
+    span:
+    - body
+    - 1964
+    - 1964
+  label: 6 隨喜功德品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-11
+    span:
+    - body
+    - 1980
+    - 1980
+  label: 難勝地攝定波羅蜜伽陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-12
+    span:
+    - body
+    - 2242
+    - 2242
+  label: 7 地獄品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-13
+    span:
+    - body
+    - 2256
+    - 2256
+  label: 現前地攝智慧波羅蜜伽陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-14
+    span:
+    - body
+    - 2463
+    - 2463
+  label: 8 清淨品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-15
+    span:
+    - body
+    - 2484
+    - 2484
+  label: 遠行地攝方便波羅蜜伽陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-16
+    span:
+    - body
+    - 2663
+    - 2663
+  label: 10 稱讚功德品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-17
+    span:
+    - body
+    - 2679
+    - 2679
+  label: 不動地攝願波羅蜜善慧地攝力波羅蜜伽陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-18
+    span:
+    - body
+    - 2977
+    - 2977
+  label: 11 魔品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0015_T_001-mulu-19
+    span:
+    - body
+    - 2991
+    - 2991
+  label: 法雲地攝智慧彼岸伽陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0015_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 3113
+  label: '佛母寶德藏般若波羅蜜經卷
+
+    中'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0015_T_002-mulu-1
+    span:
+    - body
+    - 24
+    - 24
+  label: 12 般若伽陀現世品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0015_T_002-mulu-2
+    span:
+    - body
+    - 314
+    - 314
+  label: 13 不思議品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0015_T_002-mulu-3
+    span:
+    - body
+    - 386
+    - 386
+  label: 14 譬喻品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0015_T_002-mulu-4
+    span:
+    - body
+    - 681
+    - 681
+  label: 15 天品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0015_T_002-mulu-5
+    span:
+    - body
+    - 919
+    - 919
+  label: 16 如實品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0015_T_002-mulu-6
+    span:
+    - body
+    - 1102
+    - 1102
+  label: 17 不退地祥瑞品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0015_T_002-mulu-7
+    span:
+    - body
+    - 1325
+    - 1325
+  label: 18 空品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0015_T_002-mulu-8
+    span:
+    - body
+    - 1563
+    - 1563
+  label: 19 昂天姊品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0015_T_002-mulu-9
+    span:
+    - body
+    - 1804
+    - 1804
+  label: 20 善解方便品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0015_T_002-mulu-10
+    span:
+    - body
+    - 2493
+    - 2493
+  label: 21 魔業品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0015_T_002-mulu-11
+    span:
+    - body
+    - 2733
+    - 2733
+  label: 22 善友品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0015_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 2749
+  label: '佛母寶德藏般若波羅蜜經
+
+    卷下'
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0015_T_003-mulu-1
+    span:
+    - body
+    - 24
+    - 24
+  label: 23 法王品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0015_T_003-mulu-2
+    span:
+    - body
+    - 143
+    - 143
+  label: 24 我品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0015_T_003-mulu-3
+    span:
+    - body
+    - 326
+    - 326
+  label: 25 戒品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0015_T_003-mulu-4
+    span:
+    - body
+    - 509
+    - 509
+  label: 26 幻化品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0015_T_003-mulu-5
+    span:
+    - body
+    - 749
+    - 749
+  label: 27 妙義品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0015_T_003-mulu-6
+    span:
+    - body
+    - 1017
+    - 1017
+  label: 28 散華品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0015_T_003-mulu-7
+    span:
+    - body
+    - 1229
+    - 1229
+  label: 29 聚集品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0015_T_003-mulu-8
+    span:
+    - body
+    - 1637
+    - 1637
+  label: 30 常歡喜品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0015_T_003-mulu-9
+    span:
+    - body
+    - 2045
+    - 2045
+  label: 31 出法品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0015_T_003-mulu-10
+    span:
+    - body
+    - 2565
+    - 2565
+  label: 32 善護品
+  type: mulu
+  level: 1
+hash: sha256:42bda66eb44514813029aa03f83f03f6c565390154a469f54041f731cba57226
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
